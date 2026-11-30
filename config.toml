@@ -1,5 +1,5 @@
 # TODO: đổi thành URL GitHub Pages của bạn (xem REPORT-GUIDE.md mục 3)
-baseURL = "https://contractguard-team.github.io/workshop-report/"
+baseURL = "https://donghuuhai.github.io/FCAJ_workshop/"
 relativeURLs = false
 canonifyURLs = true
 defaultContentLanguage = "en"
