@@ -29,7 +29,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** Từ ngày 14/09/2026 đến ngày 14/12/2026
 
-![Ảnh đại diện](/static/images/avatar.jpg)
+{{< img src="images/avatar.jpg" alt="Ảnh đại diện" >}}
 
 ### Nội dung báo cáo
 

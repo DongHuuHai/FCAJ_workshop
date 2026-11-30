@@ -29,7 +29,7 @@ chapter: false
 
 &emsp; **Internship duration:** From 14/09/2026 to 14/12/2026
 
-![Profile picture](/static/images/avatar.jpg)
+{{< img src="images/avatar.jpg" alt="Profile picture" >}}
 
 ### Report Content
 
